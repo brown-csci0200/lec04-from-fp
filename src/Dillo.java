@@ -4,18 +4,18 @@ package src;
  */
 public class Dillo implements IAnimal {
     public int length;
-    public boolean isDead;
+    public boolean isExtinct;
 
-    public Dillo(int howLong, boolean isD) {
+    public Dillo(int howLong, boolean isE) {
         this.length = howLong;
-        this.isDead = isD;
+        this.isExtinct = isE;
     }
 
     /**
      * @return true if this Dillo could shelter a human
      */
     public boolean canShelter() {
-        return (this.length > 60) && (this.isDead);
+        return (this.length > 60) && (this.isExtinct);
     }
 
     public boolean isNormalSize() {
